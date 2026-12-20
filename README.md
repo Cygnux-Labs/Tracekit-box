@@ -4,6 +4,8 @@
 
 # Let AI agents run real jobs without giving them your network or your keys.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cygnux-labs-tracekit-box-7eaac240/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cygnux-labs-tracekit-box-7eaac240)
+
 **Each agent job runs in its own Firecracker micro-VM with no network card. Network, secrets, model calls, commands
 and code changes all go through doors on the host, a [Tracekit](https://github.com/Cygnux-Labs/Tracekit) signer the
 agent can't reach decides each one, and you get one `.tkb` file per job that anyone can verify offline.**
